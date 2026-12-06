@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:35:23.524381+00:00",
+ "generated_at": "2026-12-06T07:22:27.875743+00:00",
  "repo": "42LUE/auto-trader",
  "config": {
   "exchange": "kraken",
@@ -30,51 +30,50 @@
   "paper_cost_per_side": 0.009
  },
  "snapshot": {
-  "generated_at": "2026-12-05T07:35:23.512985+00:00",
+  "generated_at": "2026-12-06T07:22:27.855647+00:00",
   "symbol": "BTC/AUD",
   "exchange": "kraken",
-  "last_closed_candle": "2026-12-04",
-  "close": 69024.4,
-  "price_now": 68580.6,
+  "last_closed_candle": "2026-12-05",
+  "close": 65515.2,
+  "price_now": 66349.1,
   "returns": {
-   "1d": -0.1349,
-   "7d": -0.2338,
-   "30d": -0.4006,
-   "90d": -0.3783,
-   "365d": -0.5052
+   "1d": -0.0508,
+   "7d": -0.266,
+   "30d": -0.4028,
+   "90d": -0.4131,
+   "365d": -0.513
   },
   "moving_averages": {
    "20": {
-    "value": 90006.03,
-    "price_vs_ma": -0.2331
+    "value": 88464.33,
+    "price_vs_ma": -0.2594
    },
    "50": {
-    "value": 103057.8,
-    "price_vs_ma": -0.3302
+    "value": 102022.1,
+    "price_vs_ma": -0.3578
    },
    "100": {
-    "value": 108988.19,
-    "price_vs_ma": -0.3667
+    "value": 108527.85,
+    "price_vs_ma": -0.3963
    },
    "150": {
-    "value": 103953.75,
-    "price_vs_ma": -0.336
+    "value": 103792.18,
+    "price_vs_ma": -0.3688
    },
    "200": {
-    "value": 101474.2,
-    "price_vs_ma": -0.3198
+    "value": 101261.68,
+    "price_vs_ma": -0.353
    }
   },
-  "rsi14": 12.6,
-  "realised_vol_30d_annual": 0.684,
+  "rsi14": 11.4,
+  "realised_vol_30d_annual": 0.686,
   "range_365d": {
    "high": 144992.8,
-   "low": 69024.4,
-   "drawdown_from_high": -0.5239
+   "low": 65515.2,
+   "drawdown_from_high": -0.5481
   },
   "rule_benchmark_target": 0.0,
   "last_14_closes": {
-   "2026-11-21": 91134.6,
    "2026-11-22": 92326.7,
    "2026-11-23": 92290.0,
    "2026-11-24": 90004.1,
@@ -87,7 +86,8 @@
    "2026-12-01": 89952.9,
    "2026-12-02": 88700.0,
    "2026-12-03": 79786.7,
-   "2026-12-04": 69024.4
+   "2026-12-04": 69024.4,
+   "2026-12-05": 65515.2
   },
   "accounts": {
    "claude": {
@@ -195,6 +195,11 @@
      "d": "2026-12-04",
      "eq": 20.0,
      "bh": 14.4678
+    },
+    {
+     "d": "2026-12-05",
+     "eq": 20.0,
+     "bh": 13.997
     }
    ],
    "trades": []
@@ -287,6 +292,11 @@
      "d": "2026-12-04",
      "eq": 20.0,
      "bh": 14.5063
+    },
+    {
+     "d": "2026-12-05",
+     "eq": 20.0,
+     "bh": 14.0343
     }
    ],
    "trades": []
@@ -295,6 +305,10 @@
  "decisions": [],
  "reports": {
   "daily": [
+   {
+    "name": "2026-12-06",
+    "md": "# Daily: 2026-12-05\n\n**Market** BTC/AUD 65,515 \u00b7 1d -5.1% \u00b7 7d -26.6% \u00b7 30d -40.3% \u00b7 RSI 11.4\nPrice vs averages: 20d -25.9% \u00b7 50d -35.8% \u00b7 100d -39.6% \u00b7 150d -36.9% \u00b7 200d -35.3% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $14.00\n"
+   },
    {
     "name": "2026-12-05",
     "md": "# Daily: 2026-12-04\n\n**Market** BTC/AUD 69,024 \u00b7 1d -13.5% \u00b7 7d -23.4% \u00b7 30d -40.1% \u00b7 RSI 12.6\nPrice vs averages: 20d -23.3% \u00b7 50d -33.0% \u00b7 100d -36.7% \u00b7 150d -33.6% \u00b7 200d -32.0% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $14.47\n"
@@ -362,6 +376,10 @@
   ],
   "weekly": [
    {
+    "name": "2026-W49",
+    "md": "# Weekly: week ending 2026-12-05\n\n| Account | This week | Since start | Trades (wk / total) | Fees |\n|---|---|---|---|---|\n| Claude \u2705 | +0.0% | +0.0% ($20.00) | 0 / 0 | $0.000 |\n| Rule \u2705 | +0.0% | +0.0% ($20.00) | 0 / 0 | $0.000 |\n| Buy & hold | -26.4% | -30.0% | \u2013 | \u2013 |\n\n**Claude vs rule: +0.00** \u2014 level.\n\n**Market** BTC/AUD 65,515 \u00b7 1d -5.1% \u00b7 7d -26.6% \u00b7 30d -40.3% \u00b7 RSI 11.4\nPrice vs averages: 20d -25.9% \u00b7 50d -35.8% \u00b7 100d -39.6% \u00b7 150d -36.9% \u00b7 200d -35.3% \u00b7 rule wants 0% BTC\n\n**What could I be wrong about?**\n- Nothing outside expectations this week.\n"
+   },
+   {
     "name": "2026-W48",
     "md": "# Weekly: week ending 2026-11-28\n\n| Account | This week | Since start | Trades (wk / total) | Fees |\n|---|---|---|---|---|\n| Claude \u2705 | +0.0% | +0.0% ($20.00) | 0 / 0 | $0.000 |\n| Rule \u2705 | +0.0% | +0.0% ($20.00) | 0 / 0 | $0.000 |\n| Buy & hold | -3.3% | -5.8% | \u2013 | \u2013 |\n\n**Claude vs rule: +0.00** \u2014 level.\n\n**Market** BTC/AUD 89,260 \u00b7 1d -0.9% \u00b7 7d -2.1% \u00b7 30d -19.4% \u00b7 RSI 27.3\nPrice vs averages: 20d -6.9% \u00b7 50d -16.7% \u00b7 100d -19.2% \u00b7 150d -14.3% \u00b7 200d -12.7% \u00b7 rule wants 0% BTC\n\n**What could I be wrong about?**\n- Nothing outside expectations this week.\n"
    },
@@ -371,6 +389,10 @@
    }
   ],
   "claude-review": [
+   {
+    "name": "2026-W49",
+    "md": "# Claude weekly review: 2026-W49 (week ending Sun 6 Dec 2026)\n\n## Verdict\n1. **The rule did its job this week.** It sat in 100% cash while BTC/AUD crashed \u221223% in two days (90.1k \u2192 69.0k close). Both accounts are at $20.00, while buy & hold since start is now $14.47 (\u221227.7%). That is the one thing a trend filter is designed to do.\n2. **The automation got worse.** One scheduled day was dropped entirely, so candle 2 Dec was never processed, and two other runs were 15h and 21h late. Nothing was hurt only because nothing needed to trade. PR #1, which adds backup crons, is now overdue.\n3. **No trade is anywhere near.** The next buy needs a close of roughly **+47\u201350%** (above ~103k AUD). Your Claude account still has no decision task, so \"Claude vs rule\" still measures nothing.\n\n## Numbers (marks 28 Nov \u2192 5 Dec; candles 2026-11-27 \u2192 2026-12-04)\n| | Equity | This week | Since start (19 Nov) | Trades wk / total | Fees | Max DD |\n|---|---|---|---|---|---|---|\n| Claude (yours, paper) | $20.00 | +0.0% | +0.0% | 0 / 0 | $0.00 | 0% |\n| Rule benchmark (paper) | $20.00 | +0.0% | +0.0% | 0 / 0 | $0.00 | 0% |\n| Buy & hold BTC/AUD | $14.47\u201314.51 | \u221223.5% | \u221227.5% to \u221227.7% | \u2013 | \u2013 | \u221227.7% (5 Dec) |\n\n- **Price moves:**\n  - **Daily closes:** 90,085 (27 Nov) \u2192 89,953 (1 Dec) \u2192 88,700 (2 Dec) \u2192 **79,787** (3 Dec, \u221210.0%) \u2192 **69,024** (4 Dec, \u221213.5%).\n  - **Intraday:** the low on 4 Dec was 65,069. Kraken AUD volume jumped to 85\u201395 BTC/day, from the usual 5\u201335.\n- **The crash is real, not a Kraken AUD glitch.** BTC/USD hit ~$52.5k, a 28-month low, on an NSA quantum-security warning plus ~$1.8B of leveraged liquidations (sources below).\n- **Snapshot (12-04 candle):**\n  - RSI(14) is **12.6**.\n  - 30-day realised volatility is **68%/yr**, up from 43% last week.\n  - The close is **\u221252.4%** from the 1-year closing high of 144,993. 69,024 is the new 1-year closing low.\n- **Cash avoided about $5.50 of loss per $20** versus buy & hold. Avoiding a loss is not the same as making money: both accounts have earned $0.00.\n- **Pause and kill switch:** there is no `PAUSED` or `SHUTDOWN` file in `state/claude/` or `state/rule/`. Drawdown is 0% in both.\n- **Trade count:** 0 this week, against an expected ~0.37/week. That's normal while price sits far below every average.\n\n## Current signal and distance to the next trade\nThe rule (`trend_ensemble_half`) wants **0% BTC**. It holds 50% when the close is above at least 2 of the 4 averages, and 100% when it's above all 4. As of the 2026-12-04 close of 69,024:\n\n| SMA | Value | Close vs SMA | Rise needed |\n|---|---|---|---|\n| 200d | 101,474 | \u221232.0% | +47.0% |\n| 50d | 103,058 | \u221233.0% | **+49.3%** \u2190 50% buy bar |\n| 150d | 103,954 | \u221233.6% | +50.6% |\n| 100d | 108,988 | \u221236.7% | +57.9% (100% bar) |\n\nIf price went sideways at ~69k, the bar for a buy to 50% would fall over time:\n\n| Days flat at ~69k | Rise needed for a 50% buy |\n|---|---|\n| 7 | +45% |\n| 30 | +40% |\n| 60 | +18% |\n| 90 | +3% |\n\nThe 50d average falls fastest, so the two lowest averages converge on price after roughly 2\u20133 months.\n\n- **There's realistically no trade this coming week.** +49% in a week is >5 sigma even at the current elevated volatility.\n- **Expect cash until roughly February\u2013March** unless there's a violent V-shaped recovery.\n\n## Automation health\n- **Daily runs:** cron is `15 0 * * *` (00:15 UTC). For the 7 cron days from 29 Nov to 5 Dec, **6 ran and 1 was missed**. All runs that started succeeded.\n\n  | Cron day | Start (UTC) | Late by | Candle processed |\n  |---|---|---|---|\n  | 29 Nov | 07:15 | 7h00m | 11-28 |\n  | 30 Nov | 08:03 | 7h48m | 11-29 |\n  | 1 Dec | 15:57 | **15h42m** | 11-30 |\n  | 2 Dec | 21:27 | **21h12m** | 12-01 (ran before the 12-02 candle closed) |\n  | 3 Dec | \u2014 | **missed** | \u2014 |\n  | 4 Dec | 00:59 | 0h44m | 12-03 |\n  | 5 Dec | 07:34 | 7h19m | 12-04 |\n\n  - **The 12-02 candle was never marked**, and there is no daily report for it. This had no effect, because the signal is level-based: a missed day just delays a trade by a day.\n  - In a week like this one it could have mattered. If the rule had been long, the bot would have kept holding through the 10% day without the next day's re-check being guaranteed.\n- **Today's Sunday run had not fired at 01:48 UTC (12:48pm Sydney)**, so `reports/weekly/2026-W49.md` doesn't exist yet. These numbers are from the ledgers.\n  - New observation: the weekly report is only written when the run happens on a **UTC Sunday**. So a Sunday run delayed past midnight UTC (as on 2 Dec) or dropped (as on 3 Dec) silently skips that week's report.\n- **PR #1 is still open after 2 weeks.** https://github.com/42LUE/auto-trader/pull/1\n  - It moves cron off the top of the hour (00:41 UTC) and adds backups at 01:41 and 03:41 UTC. Later runs no-op on an already-processed candle.\n  - It still merges cleanly against current main and changes no strategy, limits or config.\n  - This week's delays (up to 21h) and the dropped day are exactly what it is meant to fix.\n- **Bot and backtest parity:** `tests/replay_parity.py` passes, with 71 trades in both. The $35.48 vs $37.07 gap is the known one-day-later start and fill timing, not a bug.\n- **Ledger checks:**\n  - `cash`, `base` and `fees_paid` match zero trades in both accounts.\n  - `executions.json` is `{}`.\n  - There is no `decisions/` folder.\n  - Buy & hold marks are consistent with the ticker prices in `equity.csv`.\n- **Leftovers, unchanged and harmless:**\n  - `state/rule/state.json` still has the stale 18 Nov `last_signal` block.\n  - Daily report files are named by run date but headed by candle date.\n  - Claude account rows say `action: hold` when no decision was ever made.\n\n## What could I be wrong about?\n- **I worried about the opposite last week.** I flagged that cash near an \"oversold\" RSI of 28 might miss a V-bottom. Instead BTC fell another 23%. One good week doesn't prove the rule has an edge: it was in cash because it was *already* in cash from before the start. The test of the rule is the re-entry, which will be late by design and may whipsaw.\n- **\"Oversold\" can stay oversold.** RSI 12.6 and \u221252% from the high look like capitulation, and capitulations often bounce hard. A +20\u201330% relief rally is entirely plausible, and the rule will ignore it on purpose. If it happens, it will feel like the bot \"missed\" it. That's the cost of the design, not a fault.\n- **The risk rails were never really tested.** Had the rule been 100% long, this week's \u221223.5% would not have hit the \u221230% pause. The $0 kill switch is effectively unreachable with spot BTC. The protection here came from the signal, not the rails.\n- **AUD \u2260 USD.** The backtest is BTC/USD; the bot trades thin Kraken BTC/AUD, which wicked to 65k intraday. Closes look sane and match the news, but the AUD version of this strategy is still untested out of sample.\n- **The fair performance bar is ~18%/yr, not 28%.** That's because the paper account charges 0.9% per side. Expect a \u221225% to \u221230% drawdown at some point once it does go long.\n- **Paying for itself: no.** On $20, a good year at ~18% is about **$3.60**. So far it has made **$0.00**; it has only *not lost* ~$5.50. That covers no subscription or API cost. Nothing in the numbers changes this. It's an experiment, not income.\n\n## Proposals (max 2)\n1. **[PR #1, needs your merge, more urgent now]** Merge https://github.com/42LUE/auto-trader/pull/1.\n   - This week GitHub dropped a whole day and ran two others 15\u201321h late.\n   - With three off-peak attempts per day, a dropped run should cost at most a couple of hours, not a day.\n   - No new PR this week. The weekly-report Sunday fragility above is minor, and I'd rather not stack PRs while #1 is unmerged.\n2. **[Your call, no code]** Decide whether Claude should trade your account at all.\n   - Three weeks in, there's still no daily decision task, no `decisions/`, and no proposals.\n   - If you want it, create the task per `CLAUDE.md`, scheduled after PR #1's last backup (~3:07pm Sydney).\n   - Honestly, at today's \u221250%-from-high, high-volatility tape, the most likely good proposal for weeks is \"hold\". The value of the task is the comparison, not the action.\n   - If you don't want it, say so, and the dashboard can drop the Claude-vs-rule framing.\n\n## Sources\n- [Cointelegraph: Bitcoin crashes to 28-month low near $52K](https://cointelegraph.com/news/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk)\n- [Bitbo: Bitcoin sinks to $52K as NSA quantum warning sparks selloff](https://bitbo.io/news/bitcoin-sinks-nsa-quantum-warning/)\n- [DailyCoin: Bitcoin below $53K; $1.82B liquidations](https://dailycoin.com/quantum-shift-hits-bitcoin-below-53k-liquidations-follow/)\n- [FXStreet: Bitcoin's drop to $52,513, macro tightening not quantum panic](https://www.fxstreet.com/cryptocurrencies/news/bitcoins-drop-to-52-513-structural-macro-tightening-not-quantum-panic-drives-the-reset-202612031147)\n"
+   },
    {
     "name": "2026-W48",
     "md": "# Claude weekly review: 2026-W48 (week ending Sun 29 Nov 2026)\n\n## Verdict\n1. **Nothing traded, and that was correct for the rule.** BTC/AUD stayed below all four averages every day, so both accounts sat in 100% cash at $20.00. This week that cost about 2%, because BTC bounced slightly (+1.4% close-to-close). Since start, cash is still about 5% ahead of buy & hold.\n2. **The automation is reliable but late, and it got later.** All 7 daily runs succeeded and none were missed. They started 6h22m\u20139h31m after cron (5:37pm\u20138:46pm Sydney), worse than last week's ~6h45m. PR #1, the fix, is still open and still merges cleanly.\n3. **The Claude account is still idle.** There is no daily decision task, no `decisions/` folder and no proposal PRs. The \"Claude vs rule\" comparison measures nothing until that exists.\n\n## Numbers (marks 21 Nov \u2192 28 Nov; candles 2026-11-20 \u2192 2026-11-27)\n| | Equity | This week | Since start (19 Nov) | Trades wk / total | Fees | Max DD |\n|---|---|---|---|---|---|---|\n| Claude (yours, paper) | $20.00 | +0.0% | +0.0% | 0 / 0 | $0.00 | 0% |\n| Rule benchmark (paper) | $20.00 | +0.0% | +0.0% | 0 / 0 | $0.00 | 0% |\n| Buy & hold BTC/AUD | $18.91\u201318.96 | +2.2% (ticker marks) | \u22125.2% to \u22125.4% | \u2013 | \u2013 | \u22127.5% (21 Nov) |\n\n- **Prices:** daily closes ran from 88,864 to 90,085 this week, a +1.4% move. The week's range on closes was 90,004\u201392,327.\n- **Buy & hold** is quoted as a range because the two accounts started 14 minutes apart, at ticker prices 94,804.6 and 94,553.1. The ledger marks use the live ticker at run time, about 7pm Sydney, so they differ a little from the closes.\n- **Sample size:** this is 10 days of history with zero trades. Nothing here says anything about skill.\n- **Pause and kill switch:** there is no `PAUSED` or `SHUTDOWN` file in `state/claude/` or `state/rule/`. Drawdown is 0%, far from the \u221230% pause.\n- **Trade count:** 0/week, against an expected ~0.37/week (19.5/yr). That's normal while price is below every average. Out of sample the rule spent only ~55% of the time in the market.\n\n## Current signal and distance to the next trade\nThe rule (`trend_ensemble_half`) wants **0% BTC**. It holds 50% when the close is above at least 2 of the 4 averages, and 100% when it's above all 4. As of the 2026-11-27 close of 90,085:\n\n| SMA | Value | Close vs SMA | Rise needed | If flat for 7 more days |\n|---|---|---|---|---|\n| 200d | 102,335 | \u221212.0% | +13.6% | 101,642 |\n| 150d | 104,189 | \u221213.5% | **+15.7%** | 104,177 |\n| 50d | 107,706 | \u221216.4% | +19.6% | 103,728 (falling fast) |\n| 100d | 110,596 | \u221218.5% | +22.8% | 109,323 |\n\n- **The next trade is a buy to 50%.** That needs a close above roughly **104k AUD, about +16%**.\n  - The 50d is dropping about 4k a week. Within 1\u20132 weeks the second-cheapest average will be the 50d rather than the 150d, so the bar falls to roughly 103\u2013104k.\n- **Going to 100%** needs a close above about **110k, about +23%**.\n- **A trade this coming week is unlikely.** It would take a +14\u201316% week. BTC's 30-day realised volatility is 43% a year, which works out to about 6% a week, so a move that size is roughly a 2.5-sigma event.\n- **Context:** RSI(14) is 28 (oversold). The close is 38% below the 1-year closing high of 145k and only about 6% above the 1-year closing low of 84.7k (30 Jun).\n\n## Automation health\n- **Actions:** 7/7 scheduled runs succeeded, one per day from 22 to 28 Nov. Nothing failed and nothing was missed.\n- **Lateness:** cron is `15 0 * * *` (00:15 UTC). The actual start times were:\n\n  | Day | Start (UTC) | Behind cron |\n  |---|---|---|\n  | 22 Nov | 06:37 | 6h22m |\n  | 23 Nov | 07:26 | 7h11m |\n  | 24 Nov | 09:46 | 9h31m |\n  | 25 Nov | 08:21 | 8h06m |\n  | 26 Nov | 08:06 | 7h51m |\n  | 27 Nov | 08:16 | 8h01m |\n  | 28 Nov | 07:38 | 7h23m |\n\n  The median delay was ~7h50m.\n- **Today's Sunday run (29 Nov)** had not fired when this review ran at 01:48 UTC (12:48pm Sydney). So `reports/weekly/2026-W48.md` doesn't exist yet, for the second week running, and these numbers are computed from the ledgers instead.\n  - If `reports/weekly/2026-W48.md` isn't there by tonight, treat it as a missed run.\n- **PR #1 is still open.** It moves cron to 00:41 UTC with backup runs at 01:41 and 03:41 UTC.\n  - GitHub reports it as `mergeable: clean`, and a local merge is conflict-free.\n  - It changes no strategy, limits or config.\n  - One small nit: on a backup run, a newly logged *hold* decision would also re-send the daily report push, because `execute_pending` returns hold records too. That's harmless.\n- **Bot and backtest parity:** `tests/replay_parity.py` passes, with 71 trades in both. The $35.48 vs $37.07 gap is the known one-day-later start and the difference in fill timing. It is not a bug.\n- **Ledger checks:**\n  - `cash`, `base` and `fees_paid` are consistent with zero trades in both accounts.\n  - `executions.json` is `{}`.\n  - The `range_365d` low of 84,674.5 is a *closing* low. The intraday wick to 83,745 on 21 Nov is lower, but that's by design.\n- **Small leftovers from last week, all unchanged and none affecting trading:**\n  - `state/rule/state.json` still has the stale `last_signal` block from 18 Nov.\n  - Daily report files are named by run date but headed by candle date.\n  - Claude account rows say `action: hold` when no decision was ever made.\n- **Kraken BTC/AUD is thin.** Daily volume was about 9\u201356 BTC, with odd wicks: a 97,000 high on 23 Nov, and lows of 83,745 on 21 Nov and 87,131 on 25 Nov. That's irrelevant for $20 orders, and the rule uses closes. But it's one more reason the AUD signal won't exactly match the USD backtest.\n\n## What could I be wrong about?\n- **Cash may be the wrong place right now.** Price is near its 1-year closing low and RSI is oversold. Trend rules buy back late by design: if BTC V-bottoms here, the rule re-enters 14\u201316% higher. The out-of-sample test accepted that cost, but only 38% of its months were up. Long, boring, occasionally frustrating stretches in cash are the normal experience, not a malfunction.\n- **The headline return is too optimistic for this account.** 27.8% CAGR is the backtest at 0.15% per side. The paper account charges 0.9% per side, and at that fee the same out-of-sample test gives **~18.4% CAGR** with a \u221224.8% worst drawdown. The fair bar is roughly 18%/yr, and a \u221225% to \u221230% drawdown should be expected at some point.\n- **The backtest is BTC/USD; the bot trades BTC/AUD.** AUD swings move price relative to its averages, so trade dates and results will differ. The AUD version hasn't been tested out of sample.\n- **The GitHub delay may not be the whole story.** I'm assuming it's ordinary cron congestion at the top of the hour. If the delays persist after PR #1, the next step is an external trigger. Cron-job.org calling `workflow_dispatch` is one free option, but it would need a token stored outside GitHub.\n- **There may be a decision task I can't see.** A task stored locally in the desktop app wouldn't appear in my scheduled-task list. Either way, nothing has been produced: no decision files and no PRs.\n- **Paying for itself:** it can't, realistically. On $20, a good year at ~18% is about **$3.60**, and so far it has made **$0.00**. That covers no subscription or API cost. Treat this as a cheap experiment in whether Claude's research beats a dumb rule, not as income. Nothing in the numbers says otherwise.\n\n## Proposals (max 2)\n1. **[PR #1, needs your merge, unchanged]** Merge https://github.com/42LUE/auto-trader/pull/1.\n   - The lag is now ~8h, so the \"11:15am\" report arrives around 7pm. It also means this Sunday review keeps running before the weekly report exists.\n   - No new PR this week: this is the only code change worth making, and it's already waiting.\n2. **[Your call, scheduling only, no code]** Decide whether you want Claude to trade your account at all.\n   - **If yes:** create the daily decision task to follow `CLAUDE.md`. Schedule it for about **3:07pm Sydney**, after PR #1's last backup.\n   - **Also move this weekly review** from 12:47pm to about **3:30pm Sunday**, so it reads the bot's weekly report instead of reconstructing it.\n   - **If no:** say so, and the README/dashboard should drop the Claude-vs-rule framing, since one account will just sit at $20 cash.\n"
