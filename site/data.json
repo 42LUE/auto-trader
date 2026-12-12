@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:57:05.202701+00:00",
+ "generated_at": "2026-12-12T14:43:36.474265+00:00",
  "repo": "42LUE/auto-trader",
  "config": {
   "exchange": "kraken",
@@ -30,51 +30,50 @@
   "paper_cost_per_side": 0.009
  },
  "snapshot": {
-  "generated_at": "2026-12-11T14:57:05.192800+00:00",
+  "generated_at": "2026-12-12T14:43:36.462443+00:00",
   "symbol": "BTC/AUD",
   "exchange": "kraken",
-  "last_closed_candle": "2026-12-10",
-  "close": 72182.3,
-  "price_now": 70333.2,
+  "last_closed_candle": "2026-12-11",
+  "close": 71995.7,
+  "price_now": 73845.5,
   "returns": {
-   "1d": -0.0575,
-   "7d": -0.0953,
-   "30d": -0.3269,
-   "90d": -0.3299,
-   "365d": -0.4762
+   "1d": -0.0026,
+   "7d": 0.043,
+   "30d": -0.3329,
+   "90d": -0.333,
+   "365d": -0.4813
   },
   "moving_averages": {
    "20": {
-    "value": 83196.54,
-    "price_vs_ma": -0.1324
+    "value": 82239.6,
+    "price_vs_ma": -0.1246
    },
    "50": {
-    "value": 97484.37,
-    "price_vs_ma": -0.2596
+    "value": 96606.51,
+    "price_vs_ma": -0.2548
    },
    "100": {
-    "value": 106714.08,
-    "price_vs_ma": -0.3236
+    "value": 106355.6,
+    "price_vs_ma": -0.3231
    },
    "150": {
-    "value": 103165.98,
-    "price_vs_ma": -0.3003
+    "value": 103024.82,
+    "price_vs_ma": -0.3012
    },
    "200": {
-    "value": 100387.02,
-    "price_vs_ma": -0.281
+    "value": 100207.75,
+    "price_vs_ma": -0.2815
    }
   },
-  "rsi14": 31.5,
-  "realised_vol_30d_annual": 0.824,
+  "rsi14": 31.4,
+  "realised_vol_30d_annual": 0.821,
   "range_365d": {
    "high": 144992.8,
    "low": 65515.2,
-   "drawdown_from_high": -0.5022
+   "drawdown_from_high": -0.5035
   },
   "rule_benchmark_target": 0.0,
   "last_14_closes": {
-   "2026-11-27": 90084.8,
    "2026-11-28": 89259.9,
    "2026-11-29": 90241.0,
    "2026-11-30": 90131.2,
@@ -87,7 +86,8 @@
    "2026-12-07": 72078.8,
    "2026-12-08": 71896.3,
    "2026-12-09": 76586.2,
-   "2026-12-10": 72182.3
+   "2026-12-10": 72182.3,
+   "2026-12-11": 71995.7
   },
   "accounts": {
    "claude": {
@@ -225,6 +225,11 @@
      "d": "2026-12-10",
      "eq": 20.0,
      "bh": 14.8375
+    },
+    {
+     "d": "2026-12-11",
+     "eq": 20.0,
+     "bh": 15.5785
     }
    ],
    "trades": []
@@ -347,6 +352,11 @@
      "d": "2026-12-10",
      "eq": 20.0,
      "bh": 14.877
+    },
+    {
+     "d": "2026-12-11",
+     "eq": 20.0,
+     "bh": 15.6199
     }
    ],
    "trades": []
@@ -355,6 +365,10 @@
  "decisions": [],
  "reports": {
   "daily": [
+   {
+    "name": "2026-12-12",
+    "md": "# Daily: 2026-12-11\n\n**Market** BTC/AUD 71,996 \u00b7 1d -0.3% \u00b7 7d +4.3% \u00b7 30d -33.3% \u00b7 RSI 31.4\nPrice vs averages: 20d -12.5% \u00b7 50d -25.5% \u00b7 100d -32.3% \u00b7 150d -30.1% \u00b7 200d -28.1% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $15.58\n"
+   },
    {
     "name": "2026-12-11",
     "md": "# Daily: 2026-12-10\n\n**Market** BTC/AUD 72,182 \u00b7 1d -5.8% \u00b7 7d -9.5% \u00b7 30d -32.7% \u00b7 RSI 31.5\nPrice vs averages: 20d -13.2% \u00b7 50d -26.0% \u00b7 100d -32.4% \u00b7 150d -30.0% \u00b7 200d -28.1% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $14.84\n"
@@ -434,10 +448,6 @@
    {
     "name": "2026-11-21",
     "md": "# Daily: 2026-11-20\n\n**Market** BTC/AUD 88,864 \u00b7 1d -4.5% \u00b7 7d -11.8% \u00b7 30d -25.8% \u00b7 RSI 18.6\nPrice vs averages: 20d -14.4% \u00b7 50d -20.6% \u00b7 100d -19.6% \u00b7 150d -14.5% \u00b7 200d -13.8% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $18.51\n"
-   },
-   {
-    "name": "2026-11-20",
-    "md": "# Daily: 2026-11-19\n\n**Market** BTC/AUD 93,053 \u00b7 1d -1.0% \u00b7 7d -11.2% \u00b7 30d -21.3% \u00b7 RSI 22.2\nPrice vs averages: 20d -11.2% \u00b7 50d -17.4% \u00b7 100d -15.8% \u00b7 150d -10.5% \u00b7 200d -9.8% \u00b7 rule wants 0% BTC\n\n- **Claude (trades for you)** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- **Rule benchmark** \u2705 paper: $20.00 (+0.00 today, +0.00 total) \u00b7 0% BTC \u00b7 last action: hold\n- Buy & hold BTC since start: $19.57\n"
    }
   ],
   "weekly": [
