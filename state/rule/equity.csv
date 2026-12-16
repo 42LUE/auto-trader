@@ -25,3 +25,4 @@ time,candle,price,cash,btc,equity,buy_hold_equity,target,action,reason
 2026-12-13T13:16:59.275005+00:00,2026-12-12,73117.4,20.0,0.0,20.0,15.4659,0.0,hold,rule trend_ensemble_half
 2026-12-14T13:56:25.405073+00:00,2026-12-13,72343.9,20.0,0.0,20.0,15.3023,0.0,hold,rule trend_ensemble_half
 2026-12-15T19:28:47.163190+00:00,2026-12-14,70840.5,20.0,0.0,20.0,14.9843,0.0,hold,rule trend_ensemble_half
+2026-12-16T11:42:25.281394+00:00,2026-12-15,68681.6,20.0,0.0,20.0,14.5276,0.0,hold,rule trend_ensemble_half
